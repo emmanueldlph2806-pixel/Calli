@@ -1,0 +1,17 @@
+# Archivos compilados de Java y NetBeans
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+*.log
+
+# Librerias descargadas localmente (ej. mysql-connector-j.jar)
+lib/*.jar
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
